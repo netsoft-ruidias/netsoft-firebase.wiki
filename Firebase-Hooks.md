@@ -1,5 +1,3 @@
-# Firebase Hooks
-
 Collection of React Hooks for Firebase v9.
 
 The Firebase Web SDK is designed to work with module bundlers to remove any unused code (tree-shaking).
